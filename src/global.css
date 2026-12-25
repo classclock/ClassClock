@@ -118,6 +118,39 @@ div#page {
     padding-left: 0.15em;
 }
 
+
+.announcement {
+    background-color: rgba(1, 1, 1, 0.25);
+    max-width: 75vw;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    text-decoration: none;
+}
+
+/* // Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+    .announcement {
+        max-width: 80vw;
+    }
+}
+
+/* // Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    .announcement {
+        max-width: 85vw;
+    }
+}
+
+/* // Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+    .announcement {
+        max-width: 90vw;
+    }
+}
+
 .statusIndicator {
     /* font-size: 32px; Default size */
     position: absolute;
