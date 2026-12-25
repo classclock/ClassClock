@@ -19,8 +19,8 @@ echo "Setting environment variable YARN_CACHE_FOLDER=./.next/cache/yarn..."
 export YARN_CACHE_FOLDER=./.next/cache/yarn
  
 # Run yarn install --immutable
-echo "Running 'yarn install --immutable'..."
-yarn install --immutable
+echo "Running 'yarn install'..."
+yarn install
  
 # Check if .yarn/install-state.gz exists and copy it to node_modules/install-state.gz
 if [ -f ".yarn/install-state.gz" ]; then
