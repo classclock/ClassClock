@@ -165,7 +165,7 @@ export const App = (props: IAppProps) => {
             >
                 <FontAwesomeIcon icon={faCog} />
             </Link>
-            <a className="announcement" href="https://codeberg.org/ClassClock/ClassClock/issues/53"><i class="fas fa-life-ring"></i> ClassClock is seeking maintainers. Read the announcement</a>
+            <a className="announcement" href="https://codeberg.org/ClassClock/ClassClock/issues/53"><i className="fas fa-life-ring"></i> ClassClock is seeking maintainers. Read the announcement</a>
             <Link
                 className="cornerNavButton cornerNavTop cornerNavRight smallIcon"
                 // tslint:disable-next-line: jsx-no-lambda
